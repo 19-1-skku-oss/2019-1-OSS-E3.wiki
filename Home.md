@@ -1,11 +1,4 @@
-## Welcome to the 2019-1-OSS-E3 wiki!
-
-- Free Python Games is an Apache2 licensed collection of free Python games intended for education and fun. The games are written in simple Python code and designed for experimentation and changes. Simplified versions of several classic arcade games are included. 
-
-- We are going to contribute by doing these activities.
-   - 1.current game code and debugging.  
-   - 2.adding more functions.  
-   - 3.upgrading user interface.
+Welcome to the 2019-1-OSS-E3 wiki!
 
 <br>
 ### Members <br>
@@ -34,3 +27,10 @@ Github ID: itaewonhreedom<br>
 Role: static page management
 <br><br>
 Thank you!
+
+- Free Python Games is an Apache2 licensed collection of free Python games intended for education and fun. The games are written in simple Python code and designed for experimentation and changes. Simplified versions of several classic arcade games are included. 
+
+- We are going to contribute by doing these activities.
+   - 1.current game code and debugging.  
+   - 2.adding more functions.  
+   - 3.upgrading user interface.
