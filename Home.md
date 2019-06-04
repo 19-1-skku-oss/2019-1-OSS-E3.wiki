@@ -40,11 +40,11 @@ Github ID: itaewonhreedom
 ## Project
 - Free Python Games is an Apache2 licensed collection of free Python games intended for education and fun. The games are written in simple Python code and designed for experimentation and changes. Simplified versions of several classic arcade games are included. 
 
-<br>
 - We are going to contribute by doing these activities.
    - current game code and debugging.  
    - adding more functions.  
    - upgrading user interface.<br>
 
+Get more information
 [Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)<br>
 [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br>
