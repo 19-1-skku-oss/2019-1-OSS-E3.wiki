@@ -23,6 +23,7 @@ Github ID: itaewonhreedom
 <br><br>
 Thank you!
 
+## Members
 Role: Checking overall progress(raising issues), wiki management,  
 Role: static page management, 
 Role: Readme management, snake game code reviewing
