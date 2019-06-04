@@ -1,7 +1,6 @@
 Welcome to the 2019-1-OSS-E3 wiki!
 
-<br>
-### Members <br>
+## Members
 이름(팀장): 이재웅<br>
 학번: 2018313566<br>
 이메일: dlwodnd00@naver.com<br>
