@@ -26,11 +26,14 @@ Thank you!
 ## Role 
 **이재웅** <br>
 - Checking overall progress(raising issues) <br>
-Static page management 
-Readme management by 
-wiki management by 
-snake game code reviewing
-static page management
+- Wiki management
+**박정재** <br>
+- Readme management
+- Reviewing snake game code
+**김민수** <br>
+- Static page management 
+**유재원** <br>
+- static page management
 
 ## Project
 - Free Python Games is an Apache2 licensed collection of free Python games intended for education and fun. The games are written in simple Python code and designed for experimentation and changes. Simplified versions of several classic arcade games are included. 
