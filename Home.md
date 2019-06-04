@@ -14,23 +14,23 @@
 이메일: dlwodnd00@naver.com<br>
 Github ID: jaeung0527<br>
 Role: Checking overall progress(raising issues), wiki management,  
-<br>
+<br><br><br>
 이름: 김민수<br>
 학번: 2018311026<br>
 이메일: kms990825@naver.com<br>
 Github ID: kimminsuu<br>
 Role: static page management, 
-<br>
+<br><br><br>
 이름: 박정재<br>
 학번: 2018314121<br>
 이메일: tkfhdk123@gmail.com<br>
 Github ID: tkfhdk123<br>
 Role: Readme management, snake game code reviewing
-<br>
+<br><br><br>
 이름: 유재원<br>
 학번: 2018310207<br>
 이메일: ssly1133@naver.com<br>
 Github ID: itaewonhreedom<br>
 Role: static page management
-<br>
+<br><br><br>
 Thank you!
