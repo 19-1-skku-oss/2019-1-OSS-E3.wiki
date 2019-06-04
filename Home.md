@@ -26,12 +26,15 @@ Thank you!
 ## Role 
 **이재웅** <br>
 - Checking overall progress(raising issues) <br>
-- Wiki management<br>
+- Wiki management <br>
+
 **박정재** <br>
 - Readme management<br>
 - Reviewing snake game code<br>
+
 **김민수** <br>
 - Static page management <br>
+
 **유재원** <br>
 - static page management<br>
 
