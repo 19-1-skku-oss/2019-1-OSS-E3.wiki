@@ -23,7 +23,7 @@ Github ID: itaewonhreedom
 <br><br>
 Thank you!
 <br>
-## Role distribution
+## Role 
 **이재웅** <br>
 - Checking overall progress(raising issues) <br>
 Static page management 
@@ -32,6 +32,7 @@ wiki management by
 snake game code reviewing
 static page management
 
+## Project
 - Free Python Games is an Apache2 licensed collection of free Python games intended for education and fun. The games are written in simple Python code and designed for experimentation and changes. Simplified versions of several classic arcade games are included. 
 
 - We are going to contribute by doing these activities.
