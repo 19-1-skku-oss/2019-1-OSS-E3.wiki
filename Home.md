@@ -49,4 +49,4 @@ Github ID: itaewonhreedom
 [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br><br>
 
 ### 작성자<br>
-- > 이재웅
+- by. 이재웅
