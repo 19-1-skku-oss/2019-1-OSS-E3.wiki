@@ -6,30 +6,30 @@
    - 1.current game code and debugging.  
    - 2.adding more functions.  
    - 3.upgrading user interface.
-
-
+<br>
+## Members
 이름(팀장): 이재웅<br>
 학번: 2018313566<br>
 이메일: dlwodnd00@naver.com<br>
 Github ID: jaeung0527<br>
 Role: Checking overall progress(raising issues), wiki management,  
-
+<br>
 이름: 김민수<br>
 학번: 2018311026<br>
 이메일: kms990825@naver.com<br>
 Github ID: kimminsuu<br>
 Role: static page management, 
-
+<br>
 이름: 박정재<br>
 학번: 2018314121<br>
 이메일: tkfhdk123@gmail.com<br>
 Github ID: tkfhdk123<br>
 Role: Readme management, snake game code reviewing
-
+<br>
 이름: 유재원<br>
 학번: 2018310207<br>
 이메일: ssly1133@naver.com<br>
 Github ID: itaewonhreedom<br>
 Role: static page management
-
+<br>
 Thank you!
