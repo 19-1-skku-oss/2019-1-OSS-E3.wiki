@@ -21,7 +21,6 @@ Github ID: tkfhdk123
 이메일: ssly1133@naver.com<br>
 Github ID: itaewonhreedom
 <br><br>
-<br>
 ## Role 
 **이재웅** <br>
 - Checking overall progress(raising issues) <br>
@@ -46,5 +45,5 @@ Github ID: itaewonhreedom
    - upgrading user interface.<br><br>
 
 ### Get More Information<br>
-[Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)<br>
+[Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)<br><br>
 [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br>
