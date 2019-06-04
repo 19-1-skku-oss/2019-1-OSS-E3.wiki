@@ -45,6 +45,6 @@ Github ID: itaewonhreedom
    - adding more functions.  
    - upgrading user interface.<br><br>
 
-**####Get More Information**<br>
+####**Get More Information**<br>
 [Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)<br>
 [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br>
