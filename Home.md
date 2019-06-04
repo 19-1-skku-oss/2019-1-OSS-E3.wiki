@@ -1,4 +1,4 @@
-**Welcome to the 2019-1-OSS-E3 wiki!**
+### **Welcome to the 2019-1-OSS-E3 wiki!**
 
 ## Members
 이름(팀장): 이재웅<br>
@@ -49,4 +49,4 @@ Github ID: itaewonhreedom
 [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br><br>
 
 ### 작성자<br>
-- '이재웅'
+- > 이재웅
