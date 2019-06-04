@@ -43,8 +43,8 @@ Github ID: itaewonhreedom
 - We are going to contribute by doing these activities.
    - current game code and debugging.  
    - adding more functions.  
-   - upgrading user interface.<br>
+   - upgrading user interface.<br><br>
 
-Get more information
+**Get more information**<br>
 [Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)<br>
 [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br>
