@@ -6,7 +6,7 @@ Welcome to the 2019-1-OSS-E3 wiki!
 이메일: dlwodnd00@naver.com<br>
 Github ID: jaeung0527<br>
 Role: Checking overall progress(raising issues), wiki management,  
-<br><br>
+<br>
 이름: 김민수<br>
 학번: 2018311026<br>
 이메일: kms990825@naver.com<br>
