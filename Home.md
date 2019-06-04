@@ -1,5 +1,5 @@
 Welcome to the 2019-1-OSS-E3 wiki!
-- **ㅇㅇ** by. 'ㅇㅇㅇ'
+
 ## Members
 이름(팀장): 이재웅<br>
 학번: 2018313566<br>
@@ -22,12 +22,14 @@ Github ID: tkfhdk123
 Github ID: itaewonhreedom
 <br><br>
 Thank you!
-by.'이재웅'
+<br>
 ## Role distribution
-Checking overall progress(raising issues) by '이재웅' 
-Static page management by '김민수', '유재원' 
-Readme management by '박정재'
-wiki management by '이재웅' snake game code reviewing
+- 이재웅 <br>
+Checking overall progress(raising issues) <br>
+Static page management 
+Readme management by 
+wiki management by 
+snake game code reviewing
 static page management
 
 - Free Python Games is an Apache2 licensed collection of free Python games intended for education and fun. The games are written in simple Python code and designed for experimentation and changes. Simplified versions of several classic arcade games are included. 
