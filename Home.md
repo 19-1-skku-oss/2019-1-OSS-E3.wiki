@@ -8,7 +8,7 @@
    - 3.upgrading user interface.
 
 
-이름(팀장): 이재웅  학번: 2018313566  이메일: dlwodnd00@naver.com  Github ID: jaeung0527  Role: Checking overall progress(raising issues), wiki management,  
+이름(팀장): 이재웅  학번: 2018313566<br>이메일: dlwodnd00@naver.com<br>Github ID: jaeung0527<br>Role: Checking overall progress(raising issues), wiki management,  
 
   이름: 김민수
   학번: 2018311026
