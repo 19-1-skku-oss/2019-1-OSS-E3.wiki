@@ -34,8 +34,8 @@ Github ID: itaewonhreedom
 - Static page management <br>
 
 **유재원** <br>
-- static page management<br>
-<br>
+- Static page management<br><br>
+
 ## Project
 - Free Python Games is an Apache2 licensed collection of free Python games intended for education and fun. The games are written in simple Python code and designed for experimentation and changes. Simplified versions of several classic arcade games are included. 
 
