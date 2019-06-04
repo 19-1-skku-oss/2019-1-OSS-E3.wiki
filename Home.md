@@ -6,8 +6,9 @@
    - 1.current game code and debugging.  
    - 2.adding more functions.  
    - 3.upgrading user interface.
+
 <br>
-## Members
+## Members <br>
 이름(팀장): 이재웅<br>
 학번: 2018313566<br>
 이메일: dlwodnd00@naver.com<br>
