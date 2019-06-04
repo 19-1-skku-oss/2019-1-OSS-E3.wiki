@@ -9,17 +9,17 @@ Github ID: jaeung0527
 이름: 김민수<br>
 학번: 2018311026<br>
 이메일: kms990825@naver.com<br>
-Github ID: kimminsuu<br>
+Github ID: kimminsuu
 <br><br>
 이름: 박정재<br>
 학번: 2018314121<br>
 이메일: tkfhdk123@gmail.com<br>
-Github ID: tkfhdk123<br>
+Github ID: tkfhdk123
 <br><br>
 이름: 유재원<br>
 학번: 2018310207<br>
 이메일: ssly1133@naver.com<br>
-Github ID: itaewonhreedom<br>
+Github ID: itaewonhreedom
 <br><br>
 Thank you!
 
