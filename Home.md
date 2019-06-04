@@ -46,4 +46,7 @@ Github ID: itaewonhreedom
 
 ### Get More Information<br>
 [Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)<br><br>
-[README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br>
+[README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br><br>
+
+### 작성자<br>
+- '이재웅'
