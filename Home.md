@@ -22,7 +22,7 @@ Github ID: tkfhdk123
 Github ID: itaewonhreedom
 <br><br>
 Thank you!
-
+by.'이재웅'
 ## Role distribution
 Checking overall progress(raising issues) by '이재웅' 
 Static page management by '김민수', '유재원' 
