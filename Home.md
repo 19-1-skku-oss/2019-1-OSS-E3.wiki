@@ -2,8 +2,10 @@
 
 - Free Python Games is an Apache2 licensed collection of free Python games intended for education and fun. The games are written in simple Python code and designed for experimentation and changes. Simplified versions of several classic arcade games are included. 
 
-- We are going to contribute by doing these activities.  
-      -  1.current game code and debugging.  2.adding more functions.  3.upgrading user interface.
+- We are going to contribute by doing these activities.
+   - 1.current game code and debugging.  
+   - 2.adding more functions.  
+   - 3.upgrading user interface.
 
 
 이름(팀장): 이재웅
