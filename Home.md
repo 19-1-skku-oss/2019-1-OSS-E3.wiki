@@ -24,8 +24,8 @@ Github ID: itaewonhreedom
 Thank you!
 <br>
 ## Role distribution
-- 이재웅 <br>
-Checking overall progress(raising issues) <br>
+**이재웅** <br>
+- Checking overall progress(raising issues) <br>
 Static page management 
 Readme management by 
 wiki management by 
