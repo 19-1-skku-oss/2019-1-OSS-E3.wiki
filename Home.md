@@ -1,21 +1,5 @@
 ### **Welcome to the 2019-1-OSS-E3 wiki!**
 
-## Role 
-**이재웅** <br>
-- Checking overall progress(raising issues) <br>
-- Wiki management <br>
-
-**박정재** <br>
-- Readme management<br>
-- Reviewing snake game code<br>
-
-**김민수** <br>
-- Static page management <br>
-
-**유재원** <br>
-- Static page management<br><br>
-
-
 - [Members](https://github.com/19-1-skku-oss/2019-1-OSS-E3/wiki/Members)
 - [Project Info](https://github.com/19-1-skku-oss/2019-1-OSS-E3/wiki/Project-Info)
 - [Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)
