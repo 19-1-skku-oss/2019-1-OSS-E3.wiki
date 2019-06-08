@@ -16,10 +16,10 @@
 - Static page management<br><br>
 
 
-- [Members](https://github.com/19-1-skku-oss/2019-1-OSS-E3/wiki/Members)<br><br>
-- [Project Info](https://github.com/19-1-skku-oss/2019-1-OSS-E3/wiki/Project-Info)<br><br>
-- [Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)<br><br>
-- [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br><br>
+- [Members](https://github.com/19-1-skku-oss/2019-1-OSS-E3/wiki/Members)<br>
+- [Project Info](https://github.com/19-1-skku-oss/2019-1-OSS-E3/wiki/Project-Info)<br>
+- [Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)<br>
+- [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br>
 
 ### 작성자<br>
 - by. 이재웅
