@@ -15,18 +15,11 @@
 **유재원** <br>
 - Static page management<br><br>
 
-## Project
-- Free Python Games is an Apache2 licensed collection of free Python games intended for education and fun. The games are written in simple Python code and designed for experimentation and changes. Simplified versions of several classic arcade games are included. 
 
-- We are going to contribute by doing these activities.
-   - Current game code and debugging.  
-   - Adding more functions.  
-   - Upgrading user interface.<br><br>
-
-### Get More Information<br>
-[Members](https://github.com/19-1-skku-oss/2019-1-OSS-E3/wiki/Members)<br><br>
-[Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)<br><br>
-[README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br><br>
+- [Members](https://github.com/19-1-skku-oss/2019-1-OSS-E3/wiki/Members)<br><br>
+- [Project Info](https://github.com/19-1-skku-oss/2019-1-OSS-E3/wiki/Project-Info)<br><br>
+- [Github Page](https://19-1-skku-oss.github.io/2019-1-OSS-E3/)<br><br>
+- [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)<br><br>
 
 ### 작성자<br>
 - by. 이재웅
