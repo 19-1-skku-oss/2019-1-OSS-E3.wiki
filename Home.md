@@ -6,4 +6,4 @@
 - [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/README.md)
 
 #### 작성자<br>
-- by. '이재웅'
+- by. `이재웅`
