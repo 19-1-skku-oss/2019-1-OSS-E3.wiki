@@ -1,5 +1,5 @@
 ## Members
-### 이재웅 ###
+### 이재웅(팀장) ###
 - 학번: 2018313566<br>
 - E-mail: dlwodnd00@naver.com<br>
 - Github ID: jaeung0527
