@@ -1,4 +1,4 @@
-Our project is to comment out and code review to make it easy for Python beginners to edit the game. Also, here are some examples of modified games and annotated games.
+Our project is to comment out and code review to make it easy for Python beginners to edit the game. Also, here are some annotated games and examples of modified games.
 
 
 ### Annotated Games ###
