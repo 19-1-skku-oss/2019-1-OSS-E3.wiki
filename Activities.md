@@ -11,3 +11,4 @@ Our project is to comment out and code review to make it easy for Python beginne
 
 ### Modified Games ###
 - [snake_m.py](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/freegames/Modified%20Code/snake_m.py)
+- [Tiles_m.py](https://github.com/19-1-skku-oss/2019-1-OSS-E3/blob/master/freegames/Modified%20Code/Tiles_m.py)
